@@ -1,20 +1,20 @@
 {
-  "name": "sly",
-  "package": "sly",
-  "version": "1.0.0",
-  "title": "مكتبة sly — مكتبة sly للغة APL للغة APL",
-  "description": "مكتبة sly للغة APL. كلمات عربية للغة APL تلف حزمة sly.",
-  "entry": "sly_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sly"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sly"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sly"
+ "name": "sly",
+ "package": "sly",
+ "version": "1.0.0",
+ "title": "مكتبة sly للغة APL",
+ "description": "مكتبة sly للغة APL. كلمات عربية للغة APL تلف حزمة sly.",
+ "entry": "sly_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sly"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sly"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sly"
 }
