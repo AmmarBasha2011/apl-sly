@@ -3,7 +3,7 @@
  "package": "sly",
  "version": "1.0.0",
  "title": "مكتبة sly للغة APL",
- "description": "مكتبة sly للغة APL. كلمات عربية للغة APL تلف حزمة sly.",
+ "description": "بناء محلّلات معجمية ونحوية بأناقة بأسماء عربية: الرموز والقواعد.",
  "entry": "sly_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
